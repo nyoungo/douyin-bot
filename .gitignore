@@ -1,0 +1,23 @@
+# dependencies / runtime
+node_modules/
+__pycache__/
+*.pyc
+*.log
+
+# local browser profile, diagnostics and downloaded assets
+profile/
+debug/
+logs/
+videos/
+models/
+/login-shot.png
+/smoke.png
+
+# secrets
+src/motioncomic/agnes.key
+
+# motion-comic build intermediates (regenerable; keep small previews)
+demo/*/build/*
+!demo/*/build/subs.ass
+!demo/*/build/preview_sheet.jpg
+!demo/*/build/waveform_small.jpg
