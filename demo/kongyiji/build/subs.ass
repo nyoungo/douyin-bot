@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narr,KaiTi,60,&H00FFFFFF,&H000000FF,&H001A1A1A,&H96000000,0,0,0,0,100,100,1,0,1,3.2,1.4,2,70,70,260,1
+Style: Tag,KaiTi,34,&H00E8E8E8,&H000000FF,&H00101010,&H78000000,0,0,0,0,100,100,2,0,1,1.6,0.6,7,56,0,70,1
+Style: Big,KaiTi,210,&H00F2F6F8,&H000000FF,&H001A1A1A,&H96000000,1,0,0,0,100,100,16,0,1,4,2.5,5,0,0,0,1
+Style: Mid,KaiTi,70,&H00F2F6F8,&H000000FF,&H001A1A1A,&H96000000,0,0,0,0,100,100,8,0,1,2.6,1.4,5,0,0,0,1
+Style: Small,KaiTi,42,&H00E8EEF2,&H000000FF,&H001A1A1A,&H96000000,0,0,0,0,100,100,4,0,1,2,1.0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.80,0:01:08.02,Tag,,0,0,0,,{\alpha&H46&\fad(400,400)}鲁迅《孔乙己》
+Dialogue: 1,0:00:00.15,0:00:02.95,Big,,0,0,0,,{\an5\pos(540,700)\fsp18\fad(650,450)}孔乙己
+Dialogue: 1,0:00:00.45,0:00:02.95,Mid,,0,0,0,,{\an5\pos(540,930)\fsp10\fad(650,450)}鲁 迅
+Dialogue: 1,0:00:00.70,0:00:02.95,Small,,0,0,0,,{\an5\pos(540,1040)\fsp4\fad(650,450)}一九一九年 ·《呐喊》
+Dialogue: 1,0:01:07.97,0:01:11.07,Mid,,0,0,0,,{\an5\pos(540,800)\fsp6\fad(700,500)}原著 · 鲁迅《孔乙己》
+Dialogue: 1,0:01:08.22,0:01:11.07,Small,,0,0,0,,{\an5\pos(540,920)\fsp3\fad(700,500)}本片画面由 AI 辅助生成
+Dialogue: 1,0:01:08.22,0:01:11.07,Small,,0,0,0,,{\an5\pos(540,990)\fsp3\fad(700,500)}2.5D 动态漫 · 公版文学
+Dialogue: 2,0:00:02.85,0:00:04.57,Narr,,0,0,0,,{\fad(90,90)}鲁镇的酒店的格局
+Dialogue: 2,0:00:04.57,0:00:06.31,Narr,,0,0,0,,{\fad(90,90)}是和别处不同的
+Dialogue: 2,0:00:06.98,0:00:08.59,Narr,,0,0,0,,{\fad(90,90)}都是当街一个曲尺形
+Dialogue: 2,0:00:08.59,0:00:10.62,Narr,,0,0,0,,{\fad(90,90)}的大柜台柜里面预备
+Dialogue: 2,0:00:10.62,0:00:13.16,Narr,,0,0,0,,{\fad(90,90)}着热水可以随时温酒
+Dialogue: 2,0:00:13.91,0:00:16.42,Narr,,0,0,0,,{\fad(90,90)}做工的人傍午傍晚散了工
+Dialogue: 2,0:00:16.42,0:00:19.49,Narr,,0,0,0,,{\fad(90,90)}每每花四文铜钱买一碗酒
+Dialogue: 2,0:00:20.21,0:00:21.87,Narr,,0,0,0,,{\fad(90,90)}这是二十多年前的事
+Dialogue: 2,0:00:21.87,0:00:24.53,Narr,,0,0,0,,{\fad(90,90)}现在每碗要涨到十文靠
+Dialogue: 2,0:00:24.53,0:00:27.46,Narr,,0,0,0,,{\fad(90,90)}柜外站着热热的喝了休息
+Dialogue: 2,0:00:28.20,0:00:30.71,Narr,,0,0,0,,{\fad(90,90)}倘肯多花一文便可以买一碟
+Dialogue: 2,0:00:30.71,0:00:34.10,Narr,,0,0,0,,{\fad(90,90)}盐煮笋或者茴香豆做下酒物了
+Dialogue: 2,0:00:34.82,0:00:37.81,Narr,,0,0,0,,{\fad(90,90)}只有穿长衫的才踱进店面隔壁的
+Dialogue: 2,0:00:37.81,0:00:41.37,Narr,,0,0,0,,{\fad(90,90)}房子里要酒要菜慢慢地坐喝
+Dialogue: 2,0:00:42.08,0:00:43.84,Narr,,0,0,0,,{\fad(90,90)}孔乙己是站着喝酒
+Dialogue: 2,0:00:43.84,0:00:46.11,Narr,,0,0,0,,{\fad(90,90)}而穿长衫的唯一的人
+Dialogue: 2,0:00:46.83,0:00:49.49,Narr,,0,0,0,,{\fad(90,90)}他身材很高大青白脸色
+Dialogue: 2,0:00:49.49,0:00:52.05,Narr,,0,0,0,,{\fad(90,90)}皱纹间时常夹些伤痕一
+Dialogue: 2,0:00:52.05,0:00:54.76,Narr,,0,0,0,,{\fad(90,90)}部乱蓬蓬的花白的胡子
+Dialogue: 2,0:00:55.51,0:00:58.21,Narr,,0,0,0,,{\fad(90,90)}穿的虽然是长衫可是又脏又
+Dialogue: 2,0:00:58.21,0:01:01.67,Narr,,0,0,0,,{\fad(90,90)}破似乎十多年没有补也没有洗
+Dialogue: 2,0:01:02.39,0:01:03.95,Narr,,0,0,0,,{\fad(90,90)}他对人说话总是
+Dialogue: 2,0:01:03.95,0:01:07.35,Narr,,0,0,0,,{\fad(90,90)}满口之乎者也教人半懂不懂的

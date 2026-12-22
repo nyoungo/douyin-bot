@@ -1,0 +1,211 @@
+{
+  "slug": "liaozhai_shanshi",
+  "title": "山市",
+  "author": "蒲松龄",
+  "work": "聊斋志异",
+  "license": "公有领域：作者蒲松龄（1640-1715）于1715年逝世，著作财产权保护期已届满",
+  "source": "《聊斋志异》清康熙年间",
+  "voice": "zh-CN-YunyangNeural",
+  "rate": "-2%",
+  "pitch": "-3Hz",
+  "image_model": "agnes-image-2.5-flash",
+  "image_size": "1024x1792",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "transition": 0.5,
+  "lead_in": 0.3,
+  "tail": 0.6,
+  "title_card": {
+    "sub": "蒲 松 龄",
+    "note": "《聊斋志异》· 山市"
+  },
+  "end_lines": [
+    "原著 · 蒲松龄《聊斋志异·山市》",
+    "本片画面由 AI 辅助生成",
+    "2.5D 动态漫 · 公版文学"
+  ],
+  "tag": "蒲松龄《聊斋志异·山市》",
+  "parallax": {
+    "dolly": 0.17,
+    "drift": [
+      0.017,
+      0.012
+    ],
+    "thresholds": "0.22,0.50"
+  },
+  "depth_map": "depth/{stem}.png",
+  "style_suffix": "Chinese ink-wash and mineral-color shan shui (blue-and-green landscape) painting style, 17th-century Shandong, late Ming dynasty, azurite green and indigo with warm ochre and amber accents, aged silk and rice-paper texture, drifting mist, fine brushwork, cinematic soft light, vertical 9:16 composition. No text, no letters, no calligraphy, no seals, no watermark, no signature.",
+  "scenes": [
+    {
+      "id": "title",
+      "type": "title",
+      "image": "img/title.png",
+      "duration": 3.0,
+      "motion": "zoom_in",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "grade": "dusk",
+      "prompt": "A towering mountain mirage at dawn: on the summit of Huan Mountain in Shandong, a solitary slender pagoda rises out of a rolling sea of clouds, and behind it faint floating palaces with jade-green tiled roofs and soaring eaves glow in the pale morning sky; a small hill town of grey-tiled houses at the foot of the mountain, ancient pine trees and drifting mist, large soft empty misty sky in the upper middle for a title."
+    },
+    {
+      "id": "s01",
+      "image": "img/s01.png",
+      "narration": "奂山山市，邑八景之一也，然数年恒不一见。",
+      "motion": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "grade": "warm",
+      "prompt": "A quiet mountain town at the foot of Huan Mountain in 17th-century Shandong: grey-tiled houses, a temple gate, a stone bridge over a stream, old pine trees, a few villagers in late-Ming robes walking on the lane, the long green mountain range rising into mist behind the town, and above the summit a faint mysterious shimmer in the clouds."
+    },
+    {
+      "id": "s02",
+      "image": "img/s02.png",
+      "narration": "孙公子禹年与同人饮楼上，忽见山头有孤塔耸起，高插青冥，相顾惊疑，念近中无此禅院。",
+      "motion": "pan_right",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "grade": "warm",
+      "prompt": "Three late-Ming Chinese scholars in long scholar robes and black caps drinking wine on the upper balcony of a wooden hilltop pavilion; one of them suddenly stands and points at the distant mountain summit, where a solitary slender pagoda has appeared, rising high into the blue sky out of the clouds; the others turn in astonishment, wine cups and a wine pot on the balcony table, pine branches framing the view."
+    },
+    {
+      "id": "s03",
+      "image": "img/s03.png",
+      "narration": "无何，见宫殿数十所，碧瓦飞甍，始悟为山市。",
+      "motion": "tilt_up",
+      "focus": [
+        0.5,
+        0.42
+      ],
+      "grade": "cool",
+      "prompt": "A host of floating mirage palaces in the sky above a mountain: dozens of pavilions and halls with jade-green glazed tiles and soaring upturned eaves, arched gates and long corridors, glowing softly in the morning light among pale clouds drifting beneath them; three small scholars on a wooden pavilion balcony at the lower edge looking up in wonder."
+    },
+    {
+      "id": "s04",
+      "image": "img/s04.png",
+      "narration": "未几，高垣睥睨，连亘六七里，居然城郭矣。",
+      "motion": "pan_left",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "grade": "cool",
+      "prompt": "A vast mirage city wall floating above the mountain clouds: high ramparts with crenellated parapets and watchtowers stretching for miles across the horizon, grand city gates and corner towers, faintly glowing in misty morning light with the green mountain ridge below, a small foreground pavilion and pine tree at the bottom edge."
+    },
+    {
+      "id": "s05",
+      "image": "img/s05.png",
+      "narration": "中有楼若者，堂若者，坊若者，历历在目，以亿万计。",
+      "motion": "zoom_out",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "grade": "cool",
+      "prompt": "High aerial view of the mirage city in the clouds: countless towers, grand halls and tall ceremonial archways spread out in neat districts as far as the eye can see, glittering tiled roofs, streets and courtyards, light mist drifting between them, a small solitary wooden pavilion balcony with two tiny scholars at the bottom edge gazing over the immense spectacle."
+    },
+    {
+      "id": "s06",
+      "image": "img/s06.png",
+      "narration": "忽大风起，尘气莽莽然，城市依稀而已。",
+      "motion": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "grade": "dusk",
+      "prompt": "A sudden great wind sweeping across the mirage city in the clouds: swirling dust and grey-gold haze covering the mountain and the city, tiled roofs and towers fading into a dense blur, pine trees bending in the gale, flying leaves and rolling dust clouds, a scholar on a pavilion balcony shielding his eyes with his wide sleeve."
+    },
+    {
+      "id": "s07",
+      "image": "img/s07.png",
+      "narration": "既而风定天清，一切乌有，惟危楼一座，直接霄汉。",
+      "motion": "tilt_up",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "grade": "cool",
+      "prompt": "After the wind, a clear serene sky over Huan Mountain: everything gone, only one lone towering high tower stands far in the sky, rising straight up into the Milky Way, its silhouette sharp against a pale indigo and gold evening sky, thin clouds drifting below it, a small pavilion on the mountain summit at the bottom of the image."
+    },
+    {
+      "id": "s08",
+      "image": "img/s08.png",
+      "narration": "楼五架，窗扉皆洞开；一行有五点明处，楼外天也。",
+      "motion": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ],
+      "grade": "cool",
+      "prompt": "A tall five-storey Chinese tower standing alone in the clear evening sky, all its windows and doors flung wide open, each storey showing a row of five tiny bright points of light inside the open windows with the sky visible through them, the tower built of dark red-brown timber with dark tiled eaves and upturned corners, clouds far below it."
+    },
+    {
+      "id": "s09",
+      "image": "img/s09.png",
+      "narration": "层层指数，楼愈高，则明渐少。数至八层，裁如星点。又其上，则黯然缥缈，不可计其层次矣。",
+      "motion": "tilt_up",
+      "focus": [
+        0.5,
+        0.35
+      ],
+      "grade": "night",
+      "prompt": "Looking up at an impossibly tall tower rising into the night sky: the lower storeys clearly visible with rows of lit windows, each storey higher and smaller, the lights thinning to tiny stars at the eighth storey and fading into dim mist above, a scholar at the bottom of the frame craning his neck and counting on his fingers, deep indigo sky with faint stars."
+    },
+    {
+      "id": "s10",
+      "image": "img/s10.png",
+      "narration": "而楼上人往来屑屑，或凭或立，不一状。",
+      "motion": "pan_left",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "grade": "dusk",
+      "prompt": "The balconies of the mirage tower teeming with tiny people: merchants and travellers leaning on the railings, standing in groups, carrying bundles, gesturing and talking, some holding small lanterns, rendered at a small scale on the many storeys of the tower, clouds drifting around it, a scholar on the mountain summit below watching in wonder."
+    },
+    {
+      "id": "s11",
+      "image": "img/s11.png",
+      "narration": "逾时，楼渐低，可见其顶；又渐如常楼；又渐如高舍；倏忽如拳如豆，遂不可见。",
+      "motion": "zoom_out",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "grade": "dusk",
+      "prompt": "A mirage tower sinking and shrinking in the evening twilight: the tower gradually lowering, its top coming into view, then looking like an ordinary tower, then like a small tall house, then shrinking suddenly to the size of a fist and a bean, dissolving into twilight mist over the mountain, a lone scholar on a summit pavilion gazing at the fading lights."
+    },
+    {
+      "id": "s12",
+      "image": "img/s12.png",
+      "narration": "又闻有早行者，见山上人烟市肆，与世无别，故又名“鬼市”云。",
+      "motion": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "grade": "night",
+      "prompt": "Dawn on Huan Mountain in deep blue mist: an early traveller in a straw hat and long robe carrying a lantern and a cloth bundle, walking on a mountain path and looking up at the summit, where a bustling market town with stalls, lanterns and many tiny people glows faintly like a ghostly mirage among the clouds, with ghostly returning mirage palaces above it; eerie and quiet."
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "image": "img/end.png",
+      "duration": 3.8,
+      "motion": "zoom_out",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "grade": "night",
+      "prompt": "Quiet mountain pavilion at night after the mirage has vanished: an empty balcony with a tipped wine pot, a half-empty wine cup and a chopstick rest, a prayer ribbon fluttering on the rail, a dying warm lantern, the dark silhouette of Huan Mountain under faint stars, large dark empty area in the center, deep indigo with a faint amber glow."
+    }
+  ]
+}

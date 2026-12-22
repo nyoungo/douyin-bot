@@ -1,0 +1,140 @@
+{
+  "title": "孔乙己",
+  "author": "鲁迅",
+  "license": "公有领域：作者鲁迅（1881-1936）于1936年逝世，著作财产权保护期已届满",
+  "source": "《呐喊》1919年",
+  "voice": "zh-CN-YunyangNeural",
+  "rate": "-8%",
+  "pitch": "-2Hz",
+  "image_model": "agnes-image-2.5-flash",
+  "image_size": "1024x1792",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "transition": 0.6,
+  "lead_in": 0.35,
+  "tail": 0.70,
+  "title_card": {
+    "sub": "鲁 迅",
+    "note": "一九一九年 ·《呐喊》"
+  },
+  "end_lines": [
+    "原著 · 鲁迅《孔乙己》",
+    "本片画面由 AI 辅助生成",
+    "2.5D 动态漫 · 公版文学"
+  ],
+  "tag": "鲁迅《孔乙己》",
+  "style_suffix": "Chinese ink-wash and gouache illustration, 1930s Jiangnan water town, muted indigo, warm ochre and amber palette, aged rice-paper texture, soft cinematic lighting, fine brushwork, vertical 9:16 composition. No text, no letters, no watermark, no signature.",
+  "scenes": [
+    {
+      "id": "title",
+      "type": "title",
+      "image": "img/title.png",
+      "duration": 3.0,
+      "motion": "zoom_in",
+      "focus": [0.5, 0.40],
+      "grade": "dusk",
+      "prompt": "Misty Jiangnan water town at dusk: an old Chinese tavern with black-tiled roofs beside a stone canal bridge, one warm glowing window and hanging lanterns, a faint lonely silhouette of a tall thin man in a long gown walking away in the mist, large soft empty misty area in the upper middle for a title, muted indigo and warm ochre palette, aged rice-paper texture."
+    },
+    {
+      "id": "s01",
+      "image": "img/s01.png",
+      "narration": "鲁镇的酒店的格局，是和别处不同的：",
+      "motion": "zoom_in",
+      "focus": [0.5, 0.45],
+      "grade": "dusk",
+      "prompt": "A street corner in a 1930s Jiangnan water town at dusk: an old two-storey Chinese tavern with wooden lattice windows and a blank dark blue cloth shop flag, warm lantern light spilling out onto wet stone pavement, a few laborers in short coarse jackets walking home after work, black-tile roofs, canal and stone bridge in the misty distance, muted indigo and warm amber."
+    },
+    {
+      "id": "s02",
+      "image": "img/s02.png",
+      "narration": "都是当街一个曲尺形的大柜台，柜里面预备着热水，可以随时温酒。",
+      "motion": "pan_right",
+      "focus": [0.5, 0.52],
+      "grade": "warm",
+      "prompt": "Inside a 1930s Chinese tavern: a curved L-shaped dark wooden counter, an old bronze kettle warming rice wine in a steaming hot-water basin, rows of small ceramic wine bowls, big earthen wine jars on wooden shelves behind, warm lantern glow, an elderly shopkeeper silhouette in the background, warm amber and brown."
+    },
+    {
+      "id": "s03",
+      "image": "img/s03.png",
+      "narration": "做工的人，傍午傍晚散了工，每每花四文铜钱，买一碗酒，",
+      "motion": "zoom_in",
+      "focus": [0.5, 0.5],
+      "grade": "dusk",
+      "prompt": "1930s Chinese laborers in short coarse jackets, tired and dusty after a long day of work, walking into a small tavern at dusk, wooden counter and warm lantern light ahead, narrow wet stone street in a Jiangnan water town, evening mist, muted indigo and amber."
+    },
+    {
+      "id": "s04",
+      "image": "img/s04.png",
+      "narration": "——这是二十多年前的事，现在每碗要涨到十文，——靠柜外站着，热热的喝了休息；",
+      "motion": "pan_left",
+      "focus": [0.5, 0.48],
+      "grade": "warm",
+      "prompt": "Two or three 1930s Chinese laborers in short coarse jackets standing at an outdoor wooden tavern counter, holding small bowls of warm yellow rice wine with steam rising, drinking and resting after work, warm lantern light on their faces, dusk street in a Jiangnan water town, warm amber and indigo."
+    },
+    {
+      "id": "s05",
+      "image": "img/s05.png",
+      "narration": "倘肯多花一文，便可以买一碟盐煮笋，或者茴香豆，做下酒物了。",
+      "motion": "tilt_down",
+      "focus": [0.5, 0.45],
+      "grade": "warm",
+      "prompt": "Close-up of a 1930s Chinese tavern counter: a small blue-and-white dish of salted boiled bamboo shoots, a plate of fennel beans, a bowl of warm yellow rice wine with steam, a pair of chopsticks, rough dark wooden table, warm lantern bokeh, rich amber tones."
+    },
+    {
+      "id": "s06",
+      "image": "img/s06.png",
+      "narration": "只有穿长衫的，才踱进店面隔壁的房子里，要酒要菜，慢慢地坐喝。",
+      "motion": "zoom_out",
+      "focus": [0.5, 0.48],
+      "grade": "warm",
+      "prompt": "Inside a private back room of a 1930s Chinese tavern: a wealthy gentleman in a fine long silk gown sitting alone at a square wooden table with a wine pot and several dishes, warm candle light, wooden lattice window showing a moonlit canal outside, quiet and leisurely, amber and indigo."
+    },
+    {
+      "id": "s07",
+      "image": "img/s07.png",
+      "narration": "孔乙己是站着喝酒而穿长衫的唯一的人。",
+      "motion": "zoom_in",
+      "focus": [0.5, 0.42],
+      "grade": "cool",
+      "prompt": "Full-body scene: a tall thin old Chinese scholar about fifty years old, pale sallow face, deep wrinkles, a few small scars on his cheek, messy grey-white beard, wearing a dirty worn dark-blue long gown, patched and frayed, standing alone outside a wooden tavern counter among short-jacketed laborers, holding a small ceramic bowl of wine, dusk, warm lantern light, muted indigo, ochre and warm amber."
+    },
+    {
+      "id": "s08",
+      "image": "img/s08.png",
+      "narration": "他身材很高大；青白脸色，皱纹间时常夹些伤痕；一部乱蓬蓬的花白的胡子。",
+      "motion": "zoom_in",
+      "focus": [0.5, 0.36],
+      "grade": "cool",
+      "prompt": "Close-up portrait: a tall thin old Chinese scholar about fifty years old, pale sallow face, deep wrinkles, a few small scars on his cheek, messy grey-white beard, tired but proud eyes, wearing a dirty worn dark-blue long gown, blurred warm tavern lantern light and wooden counter in the background, muted indigo, ochre and warm amber."
+    },
+    {
+      "id": "s09",
+      "image": "img/s07.png",
+      "narration": "穿的虽然是长衫，可是又脏又破，似乎十多年没有补，也没有洗。",
+      "motion": "diag_up",
+      "focus": [0.5, 0.72],
+      "grade": "cool",
+      "prompt": ""
+    },
+    {
+      "id": "s10",
+      "image": "img/s10.png",
+      "narration": "他对人说话，总是满口之乎者也，教人半懂不懂的。",
+      "motion": "zoom_out",
+      "focus": [0.5, 0.42],
+      "grade": "dusk",
+      "prompt": "A tall thin old Chinese scholar about fifty years old, pale sallow face, deep wrinkles, a few small scars on his cheek, messy grey-white beard, wearing a dirty worn dark-blue long gown, standing at a wooden tavern counter speaking earnestly with one raised finger as if lecturing, onlookers in short coarse jackets laughing in the background, warm lantern light, dusk, muted indigo, ochre and warm amber."
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "image": "img/end.png",
+      "duration": 3.6,
+      "motion": "zoom_out",
+      "focus": [0.5, 0.5],
+      "grade": "night",
+      "prompt": "Quiet empty old Chinese tavern counter late at night: a single small ceramic wine bowl and a few fennel beans left on the dark wooden counter, a dying warm lantern, deep shadows, faint cold moonlight through a lattice window, lonely mood, large dark empty area in the center, dark muted indigo and faint amber."
+    }
+  ]
+}
